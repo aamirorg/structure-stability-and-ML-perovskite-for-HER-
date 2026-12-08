@@ -1,0 +1,8 @@
+Sample,SpaceGroup,Rwp_pct,Pv_a_A,Pv_c_A,Pv_Vol_A3,Pv_wt_pct,CeO2_a_A,CeO2_wt_pct,Mean_Co_O_A,Stage4_Status
+LaCoO3,R-3c,13.603,5.47678,14.09361,366.104,100.0,nan,0.0,1.9715,"Refined (X), Uiso fixed"
+Ce0.5La0.5CoO3,Pm-3m,13.733,3.99571,3.99571,63.794,60.7,5.15832,39.3,1.9979,Fixed Uiso (Pm-3m symmetry)
+Ce0.4Sr0.1La0.5CoO3,Pm-3m,14.189,3.87113,3.87113,58.011,60.15,5.48738,39.85,1.9356,Fixed Uiso (Pm-3m symmetry)
+Ce0.3Sr0.2La0.5CoO3,Pm-3m,13.325,3.9278,3.9278,60.596,72.2,5.65728,27.8,1.9639,Fixed Uiso (Pm-3m symmetry)
+Ce0.2Sr0.3La0.5CoO3,Pm-3m,13.797,3.86735,3.86735,57.842,82.35,5.61924,17.65,1.9337,Fixed Uiso (Pm-3m symmetry)
+Ce0.1Sr0.4La0.5CoO3,Pm-3m,15.149,3.88567,3.88567,58.668,88.47,5.40734,11.53,1.9428,Fixed Uiso (Pm-3m symmetry)
+Sr0.5La0.5CoO3,Pm-3m,12.269,4.0952,4.0952,68.679,100.0,nan,0.0,2.0476,Fixed Uiso (Pm-3m symmetry)

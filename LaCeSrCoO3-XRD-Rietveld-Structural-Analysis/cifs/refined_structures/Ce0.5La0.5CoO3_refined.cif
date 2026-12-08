@@ -1,0 +1,21 @@
+data_Ce0.5La0.5CoO3_refined
+_symmetry_space_group_name_H-M   'P m -3 m'
+_symmetry_Int_Tables_number      221
+_cell_length_a                   3.99571
+_cell_length_b                   3.99571
+_cell_length_c                   3.99571
+_cell_angle_alpha                90.000
+_cell_angle_beta                 90.000
+_cell_angle_gamma                90.000
+loop_
+  _atom_site_label
+  _atom_site_type_symbol
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  _atom_site_U_iso_or_equiv
+  La1   La+3    0.00000   0.00000   0.00000  0.5000  0.0080
+  Ce1   Ce+4    0.00000   0.00000   0.00000  0.5000  0.0080
+  Co1   Co+3    0.50000   0.50000   0.50000  1.0000  0.0060
+  O1    O-2     0.50000   0.50000   0.00000  1.0000  0.0120
